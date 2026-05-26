@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Euclid | Productos y Soluciones</title>
+    <link href="css/styles.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden pt-20">
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter h-20 max-w-container-max left-1/2 -translate-x-1/2 bg-euclid-carbon border-b border-white/10 shadow-2xl">
+    <div class="flex items-center gap-12">
+        <a href="index.html" class="flex items-center gap-3 group whitespace-nowrap">
+            <span class="material-symbols-outlined text-euclid-blue text-3xl group-hover:text-euclid-neon transition-colors">hexagon</span>
+            <span class="font-headline-md text-2xl font-bold text-armonia-white tracking-tight">EUCLID</span>
+        </a>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="philosophy.html">Filosofía</a>
+            <a class="font-body-md text-body-md text-euclid-neon transition-colors" href="products.html">Soluciones</a>
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="armonia.html">ARMON-IA</a>
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="team.html">Equipo</a>
+        </div>
+    </div>
+    <div class="flex items-center gap-6">
+        <a href="contact.html" class="bg-euclid-blue text-white hover:bg-euclid-neon hover:text-euclid-carbon px-6 py-2 rounded-sm font-button-text text-button-text uppercase tracking-wider transition-all">Contacto</a>
+    </div>
+</nav>
+
+<section class="bg-euclid-carbon py-section-padding min-h-screen">
+    <div class="max-w-container-max mx-auto px-gutter">
+        <div class="mb-16 text-center max-w-3xl mx-auto">
+            <span class="text-euclid-blue font-label-caps text-label-caps tracking-widest">NUESTRO PORTAFOLIO</span>
+            <h1 class="font-headline-xl text-headline-xl text-armonia-white mt-4">Plataformas que redefinen la industria.</h1>
+        </div>
+        
+        <div class="flex flex-col gap-10">
+            <!-- ARMON-IA Feature -->
+            <div class="bg-enterprise-gray border border-white/10 rounded-sm overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+                <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+                    <span class="text-armonia-highlight font-label-caps text-label-caps tracking-widest mb-2">SALUD MENTAL & CUMPLIMIENTO (NOM-035)</span>
+                    <h2 class="font-display-lg-mobile text-4xl sm:text-5xl text-white mb-6">ARMON-IA</h2>
+                    <p class="text-sm sm:text-base text-on-primary-container mb-8 leading-relaxed max-w-xl">
+                        Nuestra Super App de bienestar emocional impulsada por un Cerebro Multiagente de Inteligencia Artificial. Monitorea constantes vitales, asiste psicológicamente mediante el Coach Agent y asegura el cumplimiento corporativo mediante analíticas anonimizadas.
+                    </p>
+                    <a href="armonia.html" class="bg-white text-armonia-blue px-6 sm:px-8 py-3.5 sm:py-4 rounded-full font-button-text text-button-text uppercase tracking-widest hover:bg-armonia-highlight transition-all inline-flex items-center justify-center gap-2 w-full sm:w-auto max-w-xs font-bold">
+                        Explorar ARMON-IA
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="bg-gradient-to-br from-armonia-bruma to-armonia-blue flex items-center justify-center p-6 sm:p-10 min-h-[220px] sm:min-h-[400px]">
+                    <img src="img/Logo%20app.png" alt="Logo de ARMON-IA" class="h-28 w-28 sm:h-40 sm:w-40 object-contain drop-shadow-2xl"/>
+                </div>
+            </div>
+            
+            <!-- Custom Eng -->
+            <div class="bg-enterprise-gray border border-white/10 rounded-sm overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+                <div class="bg-euclid-blue/10 flex items-center justify-center p-6 sm:p-10 min-h-[220px] sm:min-h-[400px]">
+                    <span class="material-symbols-outlined text-euclid-neon text-[300px] sm:text-[400px] opacity-80">dns</span>
+                </div>
+                <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+                    <span class="text-euclid-neon font-label-caps text-label-caps tracking-widest mb-2">INFRAESTRUCTURA CORE</span>
+                    <h2 class="font-display-lg-mobile text-4xl sm:text-5xl text-white mb-6">Desarrollo Custom</h2>
+                    <p class="text-sm sm:text-base text-on-primary-container mb-8 leading-relaxed max-w-xl">
+                        Diseñamos y desarrollamos infraestructuras digitales que sostienen el futuro de su industria. Aplicamos nuestra metodología de Ingeniería Pura para crear sistemas de alto rendimiento, microservicios, APIS escalables y bases de datos seguras.
+                    </p>
+                    <a href="contact.html" class="border border-euclid-blue text-armonia-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-sm font-button-text text-button-text uppercase tracking-widest hover:bg-euclid-blue/20 transition-all inline-flex items-center justify-center gap-2 w-full sm:w-auto max-w-xs">
+                        Solicitar Análisis
+                        <span class="material-symbols-outlined">terminal</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-surface border-t border-border-subtle">
+    <div class="max-w-container-max mx-auto px-gutter py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-label-caps text-on-surface-variant">
+        <span>© 2026 Euclid. All rights reserved. Ingeniería pura.</span>
+        <div class="flex gap-6">
+            <span>Torreón, Coah. México</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

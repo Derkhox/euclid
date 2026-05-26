@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Euclid | Ingeniería Pura</title>
+    <meta name="description" content="Euclid: Ingeniería de software de alta complejidad. Pensamiento lógico, precisión matemática y arquitectura robusta."/>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="Euclid | Ingeniería Pura"/>
+    <meta property="og:description" content="Arquitectura de software de misión crítica y rendimiento empresarial."/>
+    <meta property="og:image" content="img/sebas.png"/>
+
+    <link rel="icon" type="image/svg+xml" href="img/Logo.svg"/>
+
+    <link href="css/styles.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter h-20 max-w-container-max left-1/2 -translate-x-1/2 bg-euclid-carbon border-b border-white/10">
+    <div class="flex items-center gap-12">
+        <a href="index.html" class="flex items-center gap-3 group whitespace-nowrap">
+            <span class="material-symbols-outlined text-euclid-blue text-3xl group-hover:text-euclid-neon transition-colors">hexagon</span>
+            <span class="font-headline-md text-2xl font-bold text-armonia-white tracking-tight">EUCLID</span>
+        </a>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="philosophy.html">Filosofía</a>
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="products.html">Soluciones</a>
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="armonia.html">ARMON-IA</a>
+            <a class="font-body-md text-body-md text-on-primary-container hover:text-euclid-neon transition-colors" href="team.html">Equipo</a>
+        </div>
+    </div>
+    <div class="flex items-center gap-6">
+        <a href="contact.html" class="bg-euclid-blue text-white hover:bg-euclid-neon hover:text-euclid-carbon px-6 py-2 rounded-sm font-button-text text-button-text uppercase tracking-wider transition-all">Contacto</a>
+    </div>
+</nav>
+
+<!-- Hero Section (Euclid) -->
+<header class="relative pt-32 pb-section-padding bg-euclid-carbon overflow-hidden">
+    <div class="absolute inset-0 euclid-grid-bg opacity-40"></div>
+    <div class="absolute -right-20 top-20 w-1/2 opacity-20 blur-3xl pointer-events-none">
+        <div class="aspect-square rounded-full bg-euclid-blue"></div>
+    </div>
+    <div class="relative z-10 max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 items-center gap-16">
+        <div class="space-y-8">
+            <div class="inline-flex items-center gap-2 border border-euclid-neon/30 bg-euclid-neon/5 px-3 py-1 rounded-sm">
+                <span class="text-euclid-neon font-label-caps text-label-caps">INGENIERÍA PURA</span>
+                <span class="w-1 h-1 rounded-full bg-euclid-neon animate-pulse"></span>
+            </div>
+            <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight text-armonia-white">
+                Pensamiento Lógico.<br/>Precisión <span class="text-euclid-neon">Matemática.</span>
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-primary-container max-w-xl">
+                Diseñamos y desarrollamos soluciones de software de alta complejidad que traducen la lógica pura en herramientas intuitivas, impulsando la excelencia técnica.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="products.html" class="bg-euclid-neon text-euclid-carbon px-8 py-4 rounded-sm font-button-text text-button-text uppercase tracking-widest hover:brightness-110 transition-all inline-block">Ver Soluciones</a>
+                <a href="philosophy.html" class="border border-euclid-blue text-armonia-white px-8 py-4 rounded-sm font-button-text text-button-text uppercase tracking-widest hover:bg-euclid-blue/20 transition-all inline-block">Nuestra Filosofía</a>
+            </div>
+        </div>
+        <div class="relative hidden lg:block text-center">
+             <div class="aspect-square bg-enterprise-gray p-1 border border-white/10 rounded-sm flex items-center justify-center">
+                <img alt="Logo Euclid" class="w-2 h-2 object-contain transition-all duration-700 hover:scale-110" src="img/Logo%20transparente%20(1).png"/>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Bento Grid (Pilares) -->
+<section class="bg-euclid-carbon py-section-padding border-t border-white/5">
+    <div class="max-w-container-max mx-auto px-gutter">
+        <div class="mb-16">
+            <span class="text-euclid-neon font-label-caps text-label-caps tracking-widest">PILARES ORGANIZACIONALES</span>
+            <h2 class="font-headline-xl text-headline-xl text-armonia-white mt-4">Construcción sistemática de soluciones complejas.</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[auto] md:h-[600px]">
+            <!-- Large Card: Mission -->
+            <div class="md:col-span-2 md:row-span-2 p-10 bg-enterprise-gray border border-white/10 flex flex-col justify-between group rounded-sm">
+                <div>
+                    <img src="img/Logo%20transparente%20(1).png" alt="Logo Euclid" class="h-8 w-8 mb-6 object-contain">
+                    <h3 class="font-headline-md text-headline-md text-armonia-white mb-4">Nuestra Misión</h3>
+                    <p class="text-on-primary-container text-lg leading-relaxed">Diseñar y desarrollar soluciones de software de alta complejidad que traduzcan la lógica pura en herramientas intuitivas, impulsando la excelencia técnica y la transformación digital de nuestros socios.</p>
+                </div>
+                <div class="mt-8 border-t border-white/5 pt-6 flex justify-between items-center">
+                    <span class="text-euclid-blue font-label-caps text-label-caps tracking-widest">01. MISIÓN</span>
+                    <a href="philosophy.html" class="material-symbols-outlined text-armonia-white group-hover:translate-x-2 transition-transform">arrow_forward</a>
+                </div>
+            </div>
+            
+            <!-- Vision Card -->
+            <div class="md:col-span-2 p-10 bg-enterprise-gray border border-white/10 bento-card rounded-sm">
+                <div class="flex gap-6 items-start">
+                    <span class="material-symbols-outlined text-euclid-neon text-3xl">visibility</span>
+                    <div>
+                        <h3 class="font-headline-md text-2xl text-armonia-white mb-2">Visión 2030</h3>
+                        <p class="text-on-primary-container">Consolidarnos como el referente global en ingeniería de software de precisión, siendo el puente donde la arquitectura robusta y la innovación disruptiva convergen para resolver los retos más exigentes de la industria.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Core Principles -->
+            <div class="md:col-span-1 p-8 bg-enterprise-gray border border-white/10 bento-card rounded-sm">
+                <span class="material-symbols-outlined text-euclid-neon mb-4">architecture</span>
+                <h4 class="text-armonia-white font-bold mb-2">Pensamiento Axiomático</h4>
+                <p class="text-on-primary-container text-sm">Todo sistema parte de reglas claras y bien definidas. Priorizamos el entendimiento del problema antes del código.</p>
+            </div>
+            <div class="md:col-span-1 p-8 bg-enterprise-gray border border-white/10 bento-card rounded-sm">
+                <span class="material-symbols-outlined text-euclid-neon mb-4">precision_manufacturing</span>
+                <h4 class="text-armonia-white font-bold mb-2">Precisión > Velocidad</h4>
+                <p class="text-on-primary-container text-sm">Priorizamos la calidad, estabilidad y escalabilidad por encima de soluciones rápidas pero frágiles.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-surface border-t border-border-subtle">
+    <div class="max-w-container-max mx-auto px-gutter border-t border-border-subtle py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-label-caps text-on-surface-variant">
+        <span>© 2026 Euclid &amp; ARMON-IA. All rights reserved. Ingeniería pura.</span>
+        <div class="flex gap-6">
+            <span>Torreón, Coah. México</span>
+            <span class="text-euclid-neon">Status: Operational</span>
+        </div>
+    </div>
+</footer>
+<script>
+    // Sticky Nav logic
+    window.addEventListener('scroll', () => {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 50) {
+            nav.classList.add('shadow-2xl', 'bg-euclid-carbon/90', 'backdrop-blur-md');
+        } else {
+            nav.classList.remove('shadow-2xl', 'bg-euclid-carbon/90', 'backdrop-blur-md');
+        }
+    });
+</script>
+</body>
+</html>
